@@ -13,7 +13,11 @@ Configurable logic cells (CLCs) for custom digital logic
 Up to four capture/compare/PWM (CCP) modules for pulse-width modulation and timing applications
 Multiple communication peripherals, including UART, I2C, and SPI
 The PIC24FJ64GA702 is suitable for a wide range of applications, including control systems, data acquisition, and automotive and industrial control. It is available in a 28, 44, 48-pin QFN package.
-![image](https://user-images.githubusercontent.com/116347913/209852623-0640aba3-4bc1-4761-9631-62e3ee819e25.png)
-
-
-## 
+![image](https://user-images.githubusercontent.com/116347913/209853067-743a93a3-b602-4f4f-864f-09ed10628af9.png)
+## Basic Connection Requirements
+Getting started with the PIC24FJ256GA705 family of 16-bit microcontrollers requires attention to a minimal set of device pin connections before proceeding with development. 
+The following pins must always be connected:
+* All VDD and VSS pins
+* All AVDD and AVSS pins, regardless of whether or not the analog device features are used
+* MCLR pin
+* VCAP pin
