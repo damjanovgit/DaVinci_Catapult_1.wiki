@@ -20,7 +20,7 @@ Getting started with the PIC24FJ256GA705 family of 16-bit microcontrollers requi
 The following pins must always be connected:
 * All VDD and VSS pins
 * All AVDD and AVSS pins, regardless of whether or not the analog device features are used
-* ◌̅M◌̅C◌̅L◌̅R pin
+* M̅C̅L̅R̅ pin
 * VCAP pin
 
 Recommended minimum connections are shown in the image below
