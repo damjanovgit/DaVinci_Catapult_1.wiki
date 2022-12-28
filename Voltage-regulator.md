@@ -14,7 +14,8 @@ The LM317 DC-DC converter is an electronic circuit for converting a DC source vo
 
 Basic circuit schematic is given below.
 
-![Предавања-први дио - Google Chrome 12_28_2022 11_11_21 PM](https://user-images.githubusercontent.com/116368163/209877579-e1061175-71b5-42e5-8aca-f81e89562339.png)
+![image](https://user-images.githubusercontent.com/116368163/209880620-5c6c0d8d-875e-4957-8691-8616ab3328f9.png)
+
 
 
 ### Calculations
