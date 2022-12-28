@@ -11,7 +11,7 @@ The microcontroller receives commands from the PC and converts them into control
 ## Circuit Diagram
 ![pcb](https://user-images.githubusercontent.com/91777560/209848123-29c5171c-afeb-4fd4-897a-b16112dece5c.png)
 
-## Bill of Materials
+## Required components
 * 6 stepper motor drivers
 * [Microcontroller](https://www.tme.eu/Document/03cc0ddc2cd114f3e32a5ca47d154d1f/PIC24FJxxxGA702-DTE.pdf)
 * UART-USB interface
