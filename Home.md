@@ -13,7 +13,7 @@ The microcontroller receives commands from the PC and converts them into control
 
 ## Bill of Materials
 * 6 stepper motor drivers
-* Microcontroller
+* Microcontroller(https://www.tme.eu/Document/03cc0ddc2cd114f3e32a5ca47d154d1f/PIC24FJxxxGA702-DTE.pdf)
 * UART-USB interface
 * 6 stepper motors
 * [8 latch IC](https://eu.mouser.com/ProductDetail/onsemi/MC74HC175ADG?qs=qg33o%252B8vzFoIlG2G0iHepQ%3D%3D)
