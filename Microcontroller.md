@@ -11,6 +11,7 @@ Some key features of the PIC24FJ64GA702 include:
 * Configurable logic cells (CLCs) for custom digital logic
 * Up to four capture/compare/PWM (CCP) modules for pulse-width modulation and timing applications
 * Multiple communication peripherals, including UART, I2C, and SPI
+
 The PIC24FJ64GA702 is suitable for a wide range of applications, including control systems, data acquisition, and automotive and industrial control. It is available in a 28, 44, 48-pin QFN package.
 ![PIC24FJ64GA702-R6X-Regular](https://user-images.githubusercontent.com/116347913/209854099-3bf14d28-627f-4213-9796-505d6fed2e3a.jpg)
 
