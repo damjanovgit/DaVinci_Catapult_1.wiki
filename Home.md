@@ -9,10 +9,14 @@ The circuit consists of six stepper motor drivers, a microcontroller, and a UART
 The microcontroller receives commands from the PC and converts them into control signals for the stepper motor drivers. The motor drivers use these signals to move the motors to the desired positions. The UART-USB interface allows the microcontroller to communicate with the PC, allowing the user to control the motors remotely.
 
 ## Circuit Diagram
-![scheme](https://user-images.githubusercontent.com/91777560/209472951-bfa7ece8-f3f6-4c6b-957f-77424b5afd33.png)
+![pcb](https://user-images.githubusercontent.com/91777560/209848123-29c5171c-afeb-4fd4-897a-b16112dece5c.png)
 
 ## Bill of Materials
 * 6 stepper motor drivers
 * Microcontroller
 * UART-USB interface
 * 6 stepper motors
+* [8 latch IC](https://eu.mouser.com/ProductDetail/onsemi/MC74HC175ADG?qs=qg33o%252B8vzFoIlG2G0iHepQ%3D%3D)
+* [Decoder 3/8](https://eu.mouser.com/ProductDetail/Texas-Instruments/SN74HCS237QDRQ1?qs=81r%252BiQLm7BRJlAHNZgIr4g%3D%3D)
+* [ULN2003](https://eu.mouser.com/ProductDetail/STMicroelectronics/ULN2003D1013TR?qs=YnPipOpXm6FQ98RZGZk5Pg%3D%3D)
+* [Crystal](https://eu.mouser.com/c/passive-components/frequency-control-timing-devices/crystals/?frequency=8%20MHz&series=WE-XTAL&termination%20style=Radial)
