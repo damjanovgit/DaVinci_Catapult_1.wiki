@@ -22,6 +22,8 @@ The following pins must always be connected:
 * All AVDD and AVSS pins, regardless of whether or not the analog device features are used
 * MCLR pin
 * VCAP pin
+
 Recommended minimum connections are shown in image below
+
 ![Screenshot 2022-12-28 190433](https://user-images.githubusercontent.com/116347913/209854410-19d4da57-9f02-40d9-93ee-4468659118c1.png)
 
