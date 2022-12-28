@@ -20,7 +20,7 @@ Getting started with the PIC24FJ256GA705 family of 16-bit microcontrollers requi
 The following pins must always be connected:
 * All VDD and VSS pins
 * All AVDD and AVSS pins, regardless of whether or not the analog device features are used
-* MCLR pin
+* {{overline|MCLR}} pin
 * VCAP pin
 
 Recommended minimum connections are shown in the image below
@@ -28,8 +28,8 @@ Recommended minimum connections are shown in the image below
 ![Screenshot 2022-12-28 190433](https://user-images.githubusercontent.com/116347913/209854410-19d4da57-9f02-40d9-93ee-4468659118c1.png)
 
 Recommended values are:
-* C1 through C6: 0.1 uF, 50 V Ceramic
-* C7: 10 uF, 50 V Ceramic 
+* C1 through C6: 0.1 µF, 50 V Ceramic
+* C7: 10 µF, 50 V Ceramic 
 * R1: 10 kΩ
 * R2: 100 Ω - 470 Ω
 
