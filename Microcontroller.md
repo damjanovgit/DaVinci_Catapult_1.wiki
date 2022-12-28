@@ -33,3 +33,5 @@ Recommended values are:
 * R1: 10 kΩ
 * R2: 100 Ω - 470 Ω
 
+Minimal connections and pins for programming and communication with PC are shown in schematic below
+![Screenshot 2022-12-28 195956](https://user-images.githubusercontent.com/116347913/209861717-20134efd-29d8-4a4f-a912-cd8445e9d001.png)
