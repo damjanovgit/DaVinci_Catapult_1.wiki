@@ -3,6 +3,7 @@
 
 ## Description
 The 28BYJ-48 is a small, 12 volt geared stepping motors. These stepping motors are apparently widely used to control things like automated blinds, A/C units and are mass produced. Due to the gear reduction ratio of approximately 64:1 it offers decent torque for its size at speeds of about 15 rotations per minute (RPM).[Link](https://www.daraz.com.bd/products/12v-stepper-motor-dc-12v-28byj-48-4-phase-5-wires-programmable-small-red-uction-gear-stepper-motor-compatible-with-arduino-diy-project-3d-printer-parts-i129344192.html)
+On how to drive stepper motor check this [site](https://components101.com/motors/28byj-48-stepper-motor) 
 
 ## Specifications:
 * Model : 28BYJ-48
