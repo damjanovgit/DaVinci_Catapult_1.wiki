@@ -13,9 +13,11 @@ The LM317 DC-DC converter is an electronic circuit for converting a DC source vo
 *  Module size: 35.6mm x 16.8mm
 
 Basic circuit shematic is given below.
-![image](https://user-images.githubusercontent.com/116368163/209876011-1bcaf2d1-b959-4b55-8bfb-812250cd3aff.png)
+![Предавања-први дио - Google Chrome 12_28_2022 11_11_21 PM](https://user-images.githubusercontent.com/116368163/209877579-e1061175-71b5-42e5-8aca-f81e89562339.png)
+
 
 ### Calculations
 
 We need DC/DC converter to adjust voltage from 12Vto 3,3V so we can use it as supply for microcontroller. For that we need to use some specific values of resistors. We calculate it from formulas: Vout = 1.25 {1 + (R2 / R1)}  => R2  =  R1   {(Vout / 1.25) – 1} 
 R1 resistance should be as smaller as possible, so we will set R1 to 240Ohm, and R2 should be something around 393Ohms. It is recommended foe input capacitance to be 0,1uF, and output capacitance 1uF, and they should be physically near to LM317.
+You can find more information about LM317 component on this [link](https://www.alldatasheet.com/view.jsp?Searchword=Lm317%20datasheet&gclid=CjwKCAiA76-dBhByEiwAA0_s9XMKAb5pm6n1KBjdbS3eRP9-RcN8aIkqhh8F_BB2ena5JeAjfp5bJhoC-EkQAvD_BwE).
