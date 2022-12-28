@@ -26,6 +26,7 @@ The following pins must always be connected:
 Recommended minimum connections are shown in the image below
 
 ![Screenshot 2022-12-28 190433](https://user-images.githubusercontent.com/116347913/209854410-19d4da57-9f02-40d9-93ee-4468659118c1.png)
+
 Recommended values are:
 * C1 through C6: 0.1 uF, 50 V Ceramic
 * C7: 10 uF, 50 V Ceramic 
