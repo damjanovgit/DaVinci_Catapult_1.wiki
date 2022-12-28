@@ -12,7 +12,8 @@ The LM317 DC-DC converter is an electronic circuit for converting a DC source vo
 *  Characteristic frequency: 100 (MHz)
 *  Module size: 35.6mm x 16.8mm
 
-Basic circuit shematic is given below.
+Basic circuit schematic is given below.
+
 ![Предавања-први дио - Google Chrome 12_28_2022 11_11_21 PM](https://user-images.githubusercontent.com/116368163/209877579-e1061175-71b5-42e5-8aca-f81e89562339.png)
 
 
