@@ -21,5 +21,5 @@ Basic circuit schematic is given below.
 ### Calculations
 
 We need DC/DC converter to adjust voltage from 12Vto 3,3V so we can use it as supply for microcontroller. For that we need to use some specific values of resistors. We calculate it from formulas: Vout = 1.25 {1 + (R2 / R1)}  => R2  =  R1   {(Vout / 1.25) – 1} 
-R1 resistance should be as smaller as possible, so we will set R1 to 240Ohm, and R2 should be something around 393Ohms. It is recommended foe input capacitance to be 0,1uF, and output capacitance 1uF, and they should be physically near to LM317.
+R1 resistance should be as smaller as possible, so we will set R1 to 240 Ohm, and R2 should be something around 393 Ohms(it is possible to use standard resistor value of 390 Ohms). It is recommended for input capacitance to be 0,1uF, and output capacitance 1uF, and they should be physically near to LM317.
 You can find more information about LM317 component on this [link](https://www.alldatasheet.com/view.jsp?Searchword=Lm317%20datasheet&gclid=CjwKCAiA76-dBhByEiwAA0_s9XMKAb5pm6n1KBjdbS3eRP9-RcN8aIkqhh8F_BB2ena5JeAjfp5bJhoC-EkQAvD_BwE).
