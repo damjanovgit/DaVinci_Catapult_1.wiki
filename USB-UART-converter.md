@@ -10,3 +10,7 @@ One circuit that can be used to build a USB-UART converter is the FT230X from FT
 * Easy to use with a USB-to-serial driver available for most operating systems
 ## Schematic
 ![image](https://user-images.githubusercontent.com/91777560/211058162-c448ae8c-14a5-462b-ac7c-1458abb04c60.png)
+
+## Required components
+* [FT230XS-U](https://eu.mouser.com/ProductDetail/FTDI/FT230XS-U?qs=Gp1Yz1mis3UZolxbXux7lw%3D%3D)
+* [USB receptacle](https://eu.mouser.com/ProductDetail/GCT/USB3075-30-A?qs=KUoIvG%2F9IlbGMJplbp1ybA%3D%3D)
