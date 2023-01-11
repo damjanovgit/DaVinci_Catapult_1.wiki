@@ -9,7 +9,7 @@ The circuit consists of six stepper motor drivers, a microcontroller, and a UART
 The microcontroller receives commands from the PC and converts them into control signals for the stepper motor drivers. The motor drivers use these signals to move the motors to the desired positions. The UART-USB interface allows the microcontroller to communicate with the PC, allowing the user to control the motors remotely.
 
 ## Circuit Diagram
-![Image](https://user-images.githubusercontent.com/91777560/210061561-b5753180-fce2-4a3c-b1f4-8de78a59d368.png)
+![Schema](https://user-images.githubusercontent.com/91777560/211936889-be70d24b-6199-4ac1-911f-fa98a6e54042.png)
 
 
 ## Required components
