@@ -15,7 +15,6 @@ The microcontroller receives commands from the PC and converts them into control
 ## Required components
 * 6 stepper motors
 * [Microcontroller](https://www.tme.eu/Document/03cc0ddc2cd114f3e32a5ca47d154d1f/PIC24FJxxxGA702-DTE.pdf)
-* UART-USB interface
 * [8 latch IC](https://eu.mouser.com/ProductDetail/onsemi/MC74HC175ADG?qs=qg33o%252B8vzFoIlG2G0iHepQ%3D%3D)
 * [Decoder 3/8](https://eu.mouser.com/ProductDetail/Texas-Instruments/SN74HCS237QDRQ1?qs=81r%252BiQLm7BRJlAHNZgIr4g%3D%3D)
 * [ULN2003](https://eu.mouser.com/ProductDetail/STMicroelectronics/ULN2003D1013TR?qs=YnPipOpXm6FQ98RZGZk5Pg%3D%3D)
