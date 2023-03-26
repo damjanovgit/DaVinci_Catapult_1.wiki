@@ -14,32 +14,32 @@ The algebraic equation y = kx + n is the general one in coordinate geometry for 
 
 Based on the equation of the line **P1** it follows:
 
-$y = kx + n$, $k=-tg(α1)$
-$y1 = -tg(α1)x + n$  =>  $n = y1 + tg(α1)x1$
+$y = kx + n$, $k=-tg(α_1)$
+$y_1 = -tg(α_1)x + n$  =>  $n = y_1 + tg(α_1)x_1$
 
 Based on the equation of the line **P2** it follows:
 
-$y = kx + n$, $k=tg(α2)$
-$y2 = tg(α2)x2 + n$  =>  $n = y2 - tg(α2)x2$
+$y = kx + n$, $k=tg(α_2)$
+$y_2 = tg(α_2)x_2 + n$  =>  $n = y_2 - tg(α_2)x_2$
 
 Based on the obtained equations, we get the intersection point when we equate these two equations.
 
-$tg(α2)x + y2 - tg(α2)x2 = -tg(α1)x + y1 + tg(α1)x1$
+$tg(α_2)x + y_2 - tg(α_2)x_2 = -tg(α_1)x + y_1 + tg(α_1)x_1$
 
-$x(tg(α2) + tg(α1)) = y1 - y2 + tg(α1)x1 + tg(α2)x2$
+$x(tg(α_2) + tg(α_1)) = y_1 - y_2 + tg(α_1)x_1 + tg(α_2)x_2$
 
 Therefore we conclude:
 
-**$xt = \frac{y1-y2+tg(α1)x1+tg(α2)x2}{tg(α1)+tg(α2)}$**
+**$x_t = \frac{y_1-y_2+tg(α_1)x_1+tg(α_2)x_2}{tg(α_1)+tg(α_2)}$**
 
-**$yt = tg(α2)  \frac{y1 - y2 + tg(α1)x1 + tg(α2)x2}{tg(α1) + tg(α2)} + y2 - tg(α2)x2$**
+**$y_t = tg(α_2)  \frac{y_1 - y_2 + tg(α_1)x_1 + tg(α_2)x_2}{tg(α_1) + tg(α_2)} + y_2 - tg(α_2)x_2$**
 
-Where xt and yt represent the coordinates of the target (point **T**).
+Where $x_t$ and $y_t$ represent the coordinates of the target (point **T**).
 
 # The distance of the target from the catapult
 
 Based on the mathematical calculation from the previous chapter, the distance of the target from the coordinate origin, i.e. the catapult, can be determined simply by applying the Pythagorean theorem.
 
 
-D = $\sqrt{xt^2 + yt^2}$
+D = $\sqrt{x_t^2 + y_t^2}$
 
