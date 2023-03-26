@@ -15,11 +15,13 @@ The algebraic equation $y = kx + n$ is the general one in coordinate geometry fo
 Based on the equation of the line **$P_1$** it follows:
 
 $y = kx + n$, $k=-tg(α_1)$
+
 $y_1 = -tg(α_1)x + n$  $=>$  $n = y_1 + tg(α_1)x_1$
 
 Based on the equation of the line **$P_2$** it follows:
 
 $y = kx + n$, $k=tg(α_2)$
+
 $y_2 = tg(α_2)x_2 + n$  $=>$  $n = y_2 - tg(α_2)x_2$
 
 Based on the obtained equations, we get the intersection point when we equate these two equations.
