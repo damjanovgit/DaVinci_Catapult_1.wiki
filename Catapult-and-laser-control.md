@@ -15,3 +15,8 @@ Controlling the catapult and lasers is done by entering appropriate characters i
 | c | Calibration |
 | f | Launch |
 | p | Positioning of the catapult |
+
+Using the commands **a**, **d**, **j** and **l** we control the lasers by turning them left or right until we aim at the target. 
+When the laser rays are intersected, it means that the target is aimed, and we stop their movement with the **s** and **k** commands. 
+Once we have determined the position of the target, we use the **p** command to position the catapult so that it is ready for launch. 
+Then, use command **f** to fire a cannonball. 
