@@ -6,7 +6,7 @@ The picture below shows an imaginary coordinate system, in the center of which (
 
 Point **$L_1$** $(x_1, y_1)$ represents the coordinates of the left laser, and point **$L_2$** $(x_2, y_2)$ represents the coordinates of the right laser. Point **T** represents the target that the catapult should hit, while **D** is the distance of the target from the catapult (coordinate origin). 
 
-The line **$P_1$** represents the line that passes through the points **$L_1$** and **T** and it makes the angle **$-α_1$** with the x axis. The line **$P_2$** represents the line that passes through the points **$L_2$** and **T** and it makes the angle **$α_2$** with the x axis. 
+The line **$P_1$** represents the line that passes through the points **$L_1$** and **T** and it makes the angle **$-α_1$** with the $x$ axis. The line **$P_2$** represents the line that passes through the points **$L_2$** and **T** and it makes the angle **$α_2$** with the $x$ axis. 
 
 ![proracunmat](https://user-images.githubusercontent.com/116347913/227804497-0814d9c9-1a77-4fe7-b918-b69b48be0b40.png)
 
@@ -47,7 +47,7 @@ $D = \sqrt{x_t^2 + y_t^2}$
 
 # Projectile motion analysis
 
-Given that this project is about the realization of a catapult, for this purpose we will use the basic equations of an projectile motion.
+Given that this project is about the realization of a catapult, for this purpose we will use the basic equations of a projectile motion.
 
 ![projectileMotion](https://user-images.githubusercontent.com/116347913/228039109-73425d6c-035e-435a-bc7e-e952d0df494f.png)
 
@@ -65,4 +65,61 @@ $2α=arcsin\frac{gD}{v_0^2}$
 
 $α=\frac{arcsin\frac{gD}{v_0^2}}{2}$
 
-Where $v_0$ is the initial velocity of the object, $α$ is the angle of launch and $g$ is the acceleration of the earth's gravity.
+Where $v_0$ is the initial velocity of the object, $α$ is the angle of launch and $g$ is the acceleration of the Earth's gravity.
+
+# Implementation of mathematical functions in programming language C
+
+For the software implementation of derived mathematical equations, it is necessary to initially create a structure that represents a point in the geometric plane, i.e. its coordinates. 
+
+```
+typedef struct coord{
+    float x,y;
+}COORD;
+```
+
+We will use the ```calculate_target_coords``` function to calculate the coordinates of the target $T(x_t,y_t)$. This function is implemented using equations for $x_t$ and $y_t$ from the first chapter.
+
+```
+void calculate_target_coords(COORD laser1_coord,float laser1_angle,COORD laser2_coord,float laser2_angle, COORD * target_coord)
+{
+    float x, y;
+    x = laser1_coord.y - laser2_coord.y;
+    x += tan(-laser1_angle)*laser1_coord.x;
+    x+= tan(laser2_angle )* laser2_coord.x;
+    x = x/(tan(laser2_angle)+tan(-laser1_angle));
+    
+    y = tan(laser2_angle)* x +laser2_coord.y - tan(laser2_angle)*laser2_coord.x;
+    target_coord->x = x;
+    target_coord->y = y;
+}
+``` 
+
+To calculate the distance $D$ of the target from the catapult, we will use the ```calculate_distance``` function:
+```
+inline float calculate_distance(COORD target_coord)
+{
+    return sqrt(target_coord.x*target_coord.x + target_coord.y*target_coord.y);
+}
+```
+
+For calculation of the launch angle $α$ we will use ```calculate_angle``` function, which is implemented using resulting equation from **Projectile motion analysis** chapter:
+
+```
+void calculate_angle(COORD target_coord,float speed, float * catapult_angle)
+{
+    float distance = calculate_distance(target_coord);
+    *catapult_angle = asin(9.81*distance/(speed*speed))/2;
+}
+```
+To calculate the angle that the line which passes through $T(x_t,y_t)$ and coordinate origin $(0.0)$ makes with the x axis, we will use the ```calculate_target_position_angle``` function:
+
+```
+float calculate_target_position_angle(COORD target_coord)
+{
+    float atan_tmp = atan(target_coord.y/target_coord.x);
+    if(target_coord.x < 0){
+        atan_tmp += 3.1415;
+    }
+    return atan_tmp;
+}
+```
