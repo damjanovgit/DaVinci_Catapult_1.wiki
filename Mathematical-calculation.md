@@ -111,7 +111,7 @@ void calculate_angle(COORD target_coord,float speed, float * catapult_angle)
     *catapult_angle = asin(9.81*distance/(speed*speed))/2;
 }
 ```
-To calculate the angle that the line which passes through $T(x_t,y_t)$ and coordinate origin $(0.0)$ makes with the x axis, we will use the ```calculate_target_position_angle``` function:
+To calculate the angle that the line which passes through $T(x_t,y_t)$ and coordinate origin $(0,0)$ makes with the x axis, we will use the ```calculate_target_position_angle``` function:
 
 ```
 float calculate_target_position_angle(COORD target_coord)
@@ -123,3 +123,5 @@ float calculate_target_position_angle(COORD target_coord)
     return atan_tmp;
 }
 ```
+
+The declaration and implementation of these functions can be found in the sw/DaVinci.X folder.
