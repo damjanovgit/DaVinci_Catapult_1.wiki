@@ -38,10 +38,31 @@ Therefore we conclude:
 
 Where $x_t$ and $y_t$ represent the coordinates of the target (point **T**).
 
-# The distance of the target from the catapult
+## The distance of the target from the catapult
 
 Based on the mathematical calculation from the previous chapter, the distance of the target from the coordinate origin, i.e. the catapult, can be determined simply by applying the Pythagorean theorem.
 
 
 $D = \sqrt{x_t^2 + y_t^2}$
 
+# Projectile motion analysis
+
+Given that this project is about the realization of a catapult, for this purpose we will use the basic equations of an projectile motion.
+
+![projectileMotion](https://user-images.githubusercontent.com/116347913/228039109-73425d6c-035e-435a-bc7e-e952d0df494f.png)
+
+In the previous chapter, we calculated the distance of the target from the catapult $D$, which in this case would represent the range of the projectile.
+
+Projectile range is simply calculated using the following formula:
+
+$D=\frac{v_0^2}{g}sin2α$
+
+Therefore it follows:
+
+$sin2α= \frac{gD}{v_0^2}$
+
+$2α=arcsin\frac{gD}{v_0^2}$
+
+$α=\frac{arcsin\frac{gD}{v_0^2}}{2}$
+
+Where $v_0$ is the initial velocity of the object, $α$ is the angle of launch and $g$ is the acceleration of the earth's gravity.
