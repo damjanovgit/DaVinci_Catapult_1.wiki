@@ -2,6 +2,8 @@ This chapter describes how to control the catapult and lasers using the appropri
 
 # Control commands
 
+Controlling the catapult and lasers is done by entering appropriate characters into the serial communication terminal. The communication takes place via the UART interface. The table below represents the commands with the corresponding characters and description.
+
 | Command | Functionality |
 | :------: | :------: | 
 | a | Laser 1 left rotation |
