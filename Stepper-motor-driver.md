@@ -7,7 +7,7 @@ A stepper motor controller is a device that is used to control the movement of a
 ## Components
 The stepper motor controller consists of several components, including:
 
-1. Decoder 3/8: A decoder is a digital circuit that converts a binary input into a specific output. In this case, the decoder 3/8 converts an 8-bit binary input into one of eight possible outputs.
+1. Decoder 3/8: A decoder is a digital circuit that converts a binary input into a specific output. In this case, the decoder 3/8 converts an 3-bit binary input into one of eight possible outputs.
 
 2. Six four-bit latches: A latch is a type of digital circuit that can store a single bit of data. A four-bit latch can store four bits of data, meaning it can store 16 different values (0000 to 1111 in binary).
 
