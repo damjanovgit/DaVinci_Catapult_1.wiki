@@ -15,6 +15,13 @@ Controlling the catapult and lasers is done by entering appropriate characters i
 | c | Calibration |
 | f | Launch |
 | p | Positioning of the catapult |
+| b | Rotate catapult left |
+| m | Rotate catapult right |
+| n | Stop rotating |
+| z | --- |
+| u | --- |
+| i | --- |
+| o | --- |
 
 Using the commands **a**, **d**, **j** and **l** we control the lasers by turning them left or right until we aim at the target. 
 When the laser rays are intersected, it means that the target is aimed, and we stop their movement with the **s** and **k** commands. 
