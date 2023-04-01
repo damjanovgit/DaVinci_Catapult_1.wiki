@@ -18,12 +18,12 @@ Controlling the catapult and lasers is done by entering appropriate characters i
 | b | Rotate catapult left |
 | m | Rotate catapult right |
 | n | Stop rotating |
-| z | --- |
-| u | --- |
-| i | --- |
-| o | --- |
+| z | Tension management |
+| u | Tension management |
+| i | Firing |
+| o | Firing |
 
 Using the commands **a**, **d**, **j** and **l** we control the lasers by turning them left or right until we aim at the target. 
 When the laser rays are intersected, it means that the target is aimed, and we stop their movement with the **s** and **k** commands. 
 Once we have determined the position of the target, we use the **p** command to position the catapult so that it is ready for launch. 
-Then, use command **f** to fire a cannonball. 
+Then, use command **f** to fire a cannonball. Using the **b**, **m**, **n**, **z**, **u**, **i**, **o** commands, manual control of all other motors is enabled for testing purposes.
