@@ -70,7 +70,7 @@ Where $v_0$ is the initial velocity of the object, $α$ is the angle of launch a
 # Lever tightning angle
 
 The angle of tightning of the firing lever was determined experimentally.
-![343974231_1037225187258456_9202134157858769871_n](https://user-images.githubusercontent.com/116347913/234928424-265c4feb-73fd-404b-8b29-deb6e444fb40.jpg)
+<img width="500x600" src=https://user-images.githubusercontent.com/116347913/234928424-265c4feb-73fd-404b-8b29-deb6e444fb40.jpg>
 
 
  
