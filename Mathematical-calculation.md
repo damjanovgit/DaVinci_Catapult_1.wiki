@@ -76,7 +76,7 @@ The angle of tightning of the firing lever was determined experimentally.
  
 The picture below shows six points: $A(0.6, 0.6)$, $B(0.85, 0.73)$, $C(1.1, 0.87)$, $D(1.4, 1.22)$, $E(1.7, 1.57)$ and $F(2.3, 1.78)$, where the $x$ coordinate represents the distance in meters, and the $y$ coordinate represents the angle (in radians) by which the lever should be tilted before firing the cannon ball. The angle by which the lever will be stretched is calculated in relation to the distance of the target from the catapult. After determining the points, the interpolated function has the form: $y = 0.75x + 0.25$.  
 
-![341762869_7041838239166734_8879709719309253733_n](https://user-images.githubusercontent.com/116347913/234928508-ee2c59e1-e921-4603-a44f-9c6d11c5587f.jpg)
+<img width="500x700" src=https://user-images.githubusercontent.com/116347913/234928508-ee2c59e1-e921-4603-a44f-9c6d11c5587f.jpg>
 
 
 # Implementation of mathematical functions in programming language C
