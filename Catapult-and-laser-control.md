@@ -2,7 +2,7 @@ This chapter describes how to control the catapult and lasers using the appropri
 
 # Control commands
 
-Controlling the catapult and lasers is done by entering appropriate characters into the serial communication terminal. The communication takes place via the UART interface. The table below represents the commands with the corresponding characters and description.
+Controlling the catapult and lasers is done by entering appropriate characters into the serial communication terminal. The communication takes place via the UART interface. UART communication speed is 9600 kps, 8 data bits and 1 stop bit are sent. The table below represents the commands with the corresponding characters and description.
 
 | Command | Functionality |
 | :------: | :------: | 
