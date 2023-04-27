@@ -1,4 +1,4 @@
-This chapter describes the mathematical calculation of target coordinates based on laser coordinates.
+This chapter describes the mathematical calculation of target coordinates based on laser coordinates and the angle of rotation of certain stepper motors based on those coordinates.
 
 # Intersection point
 
@@ -135,6 +135,50 @@ float calculate_target_position_angle(COORD target_coord)
     }
     return atan_tmp;
 }
+```
+
+Implementation of functions responsible for the calculation of the angle of tension of the lever based on the distance ```calculate_tight_angle```:
+
+```
+#ifdef LUT
+double LUT_TIGHT[] ={0.6, 0.73, 0.87, 1.22, 1.57, 1.8};
+
+
+static double calculate_tight_angle(double distance){
+    if(distance < 0.6){
+        return LUT_TIGHT[0]; 
+    }
+    else if(distance >=0.6 && distance < 0.75){
+        return LUT_TIGHT[1];
+    }
+    else if(distance >=0.75 && distance < 1.0){
+        return LUT_TIGHT[2];
+    }
+    else if(distance >=1.0 && distance < 1.2){
+        return LUT_TIGHT[3];
+    }
+    else if(distance >=1.2 && distance < 1.5){
+        return LUT_TIGHT[4];
+    }
+    else if(distance >=1.5 && distance < 2){
+        return LUT_TIGHT[5];
+    }
+    else{
+        return LUT_TIGHT[6];
+    }
+}
+#else
+static double calculate_tight_angle(double distance){
+    double trsh= 2.0;
+    double result;
+    result = 0.75*distance +0.25;
+    if(result >trsh)
+        result = trsh;
+    else if(result <0.5)
+        result = 0.5;
+    return result;
+}
+#endif
 ```
 
 The declaration and implementation of these functions can be found in the sw/DaVinci.X folder.
